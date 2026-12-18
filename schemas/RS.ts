@@ -857,7 +857,7 @@ interface RedditPost {
 			voting_end_timestamp: number,
 		}|null|boolean,
 		post_categories?: null,
-		post_hint?: "image"|"link"|"rich:video"|"self"|"hosted:video"|"video"|"gallery",
+		post_hint?: "image"|"link"|"rich:video"|"hosted:video"|"self"|"video"|"gallery",
 		preview?: {
 			enabled?: boolean,
 			images: {
@@ -1273,7 +1273,7 @@ interface RedditPost {
 	outbound_link?: {
 		created?: number|null,
 		expiration?: number|null,
-		url?: string,
+		url?: string|null,
 	},
 	over_18: boolean,
 	parent_whitelist_status?: "all_ads"|"promo_adult_nsfw"|"house_only"|"promo_all"|"no_ads"|"some_ads"|"promo_specified"|"promo_adult"|null,

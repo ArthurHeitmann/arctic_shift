@@ -556,12 +556,12 @@ interface RedditPost_2026 {
 	outbound_link?: {
 		created?: null|number,
 		expiration?: null|number,
-		url?: string,
+		url?: string|null,
 	},
 	over_18: boolean,
 	permalink: string,
 	pinned: boolean,
-	poll_data?: boolean|{
+	poll_data?: {
 		is_prediction: boolean,
 		options: {
 			id: string,
@@ -577,8 +577,8 @@ interface RedditPost_2026 {
 		user_won_amount: null,
 		vote_updates_remained: null,
 		voting_end_timestamp: number,
-	}|null,
-	post_hint?: "image"|"hosted:video"|"link"|"rich:video"|"self"|"video"|"gallery",
+	}|boolean|null,
+	post_hint?: "image"|"hosted:video"|"link"|"rich:video"|"video"|"self"|"gallery",
 	preview?: {
 		enabled?: boolean,
 		images: {

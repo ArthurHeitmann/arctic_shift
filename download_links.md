@@ -51,6 +51,7 @@ Please seed the torrents for as long as possible. Shortly after release download
 | 2026-08           | [Academic Torrents](https://academictorrents.com/details/f4848163a5fb650e4b15eee0202858447bca120a)              |                                                                                                    |
 | 2026-09           | [Academic Torrents](https://academictorrents.com/details/98b6dbad155750c4d5f65d5923e0c2d11f46da85)              |                                                                                                    |
 | 2026-10 \*        | [Academic Torrents](https://academictorrents.com/details/cad23a4958be1af511a0f85d7cdb6b5ff50ea972)              |                                                                                                    |
+| 2026-11           | [Academic Torrents](https://academictorrents.com/details/829bcf9103f6453b9990da01ca48319c79b8c5af)              |                                                                                                    |
 
 \* Due to changes in the reddit API and archiving methods, there might be some small differences in the json schema. If there's anything broken, please let me know
 
